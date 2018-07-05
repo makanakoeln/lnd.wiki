@@ -1,5 +1,3 @@
-# Monitoring LND with check_mk
-
 ![](https://i.redd.it/3ia72cufw2811.png)
 
 
