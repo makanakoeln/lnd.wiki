@@ -1,6 +1,6 @@
 # Monitoring LND with check_mk
 
-![](https://i.redd.it/cmjgzpm75k311.png)
+![](https://i.redd.it/3ia72cufw2811.png)
 
 
 What to do:
