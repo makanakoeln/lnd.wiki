@@ -12,3 +12,5 @@ What to do:
 
 All Links to the 3rd party tutorials can be found here:\
 https://github.com/makanakoeln/lnd
+
+![LND checks](https://i.redd.it/0dluyzah6k311.png)
